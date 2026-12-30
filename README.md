@@ -2,7 +2,7 @@
 
 > Building reliable, security-aware AI agents in production.
 
-I'm an AI engineer with **8+ years in IT** and around **4 years in software development**. I've been using large language models for about **4 years**, and running them **in production for the last 14 months**. My focus is **agentic AI** — multi-agent systems, the **Model Context Protocol (MCP)**, and **RAG** — built on a cybersecurity and digital-forensics background that makes reliability, security, and privacy part of the design, not an afterthought.
+I'm an AI engineer with **8+ years in IT** and around **4 years in software development**. I've been using large language models for about **4 years**, and running them **in production since July 2025**. My focus is **agentic AI** — multi-agent systems, the **Model Context Protocol (MCP)**, and **RAG** — built on a cybersecurity and digital-forensics background that makes reliability, security, and privacy part of the design, not an afterthought.
 
 🔭 Founder of **Neural Labs** — *NeuraHack* (cybersecurity) · *NeuralLink* (automation).
 
@@ -12,15 +12,16 @@ I'm an AI engineer with **8+ years in IT** and around **4 years in software deve
 
 - **Agentic AI** — multi-agent systems, agent orchestration, tool use · **LangGraph**
 - **MCP** — I built my own MCP server, so I know the protocol from the inside
-- **RAG** — chunking, embeddings, vector databases (Qdrant), semantic retrieval, reranking
+- **RAG** — chunking, embeddings, vector databases (ChromaDB), semantic retrieval
 - **Languages** — Python · JavaScript / Node.js · Bash
-- **Infra** — Docker · CI · AWS (incl. Bedrock) · n8n
+- **Infra** — Docker · CI · AWS · n8n
 - **Security** — pentesting, digital forensics, OSINT → AI designed with human oversight
 
 ### 🚀 A few things I've built
 
 - 🎥 **[CameraVJ](https://github.com/juancla001/CameraVJ)** — real-time, motion- and audio-reactive camera VJ tool for live events (Python, MIDI K2, Auto-VJ mode).
-- 🤖 Production multi-agent systems and a custom MCP server *(private / client work)*.
+- 🤖 Five production agents on a Python agent framework with native tool use *(private / client work)*.
+- 🔌 A personal MCP server: stdio, 7 read-only tools *(private)*.
 - 🔐 Security & digital-forensics tooling at Neural Labs.
 
 ### 📫 Let's talk
