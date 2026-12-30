@@ -20,6 +20,7 @@ I'm an AI engineer with **8+ years in IT** and around **4 years in software deve
 ### 🚀 A few things I've built
 
 - 🎥 **[CameraVJ](https://github.com/juancla001/CameraVJ)** — real-time, motion- and audio-reactive camera VJ tool for live events (Python, MIDI K2, Auto-VJ mode).
+- 🧪 **[holy-algorithm-bible-eval](https://github.com/juancla001/holy-algorithm-bible-eval)** — local eval harness and baseline results for a public accuracy set, plus probes of its MCP tool.
 - 🤖 Five production agents on a Python agent framework with native tool use *(private / client work)*.
 - 🔌 A personal MCP server: stdio, 7 read-only tools *(private)*.
 - 🔐 Security & digital-forensics tooling at Neural Labs.
